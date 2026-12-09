@@ -1,6 +1,6 @@
 /* Service worker – Arbitrer en Badminton Voie Pro
    Pensez à incrémenter VERSION à chaque mise en ligne d'une nouvelle version. */
-const VERSION = 'v1.0.0';
+const VERSION = 'v1.1.0';
 const CACHE = 'scorer-bad-vp-' + VERSION;
 const ASSETS = [
   './',
